@@ -1,0 +1,91 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-color: darkred;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* gap: 5vh; */
+}
+
+.container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2vh;
+}
+
+#screen {
+    height: 80vh;
+    width: 80vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+button, #resolution {
+    padding: 1vh;
+    font-size: 3vh;
+    border: 3px solid black;
+    box-shadow: 1px 1px 5px rgb(27, 27, 27);
+    border-radius: 3vh;
+}
+
+#changeSizeBtn:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0 0 0 var(--shadow-color);
+}
+
+.pixel {
+    background-color: rgba(0, 0, 0, 0);
+    flex: 1 1 auto;
+    border: 1px solid black;
+    user-select: none;
+}
+
+.line {
+    display: flex;
+    flex: 1 1 auto;
+}
+
+#footer {
+    display: flex;
+    justify-content: center;
+    gap: 3vh;
+}
+
+h3 {
+    margin:0;
+    color: white;
+    font-size: 3vh;
+    font-family: "Arial black";
+    text-align: center;
+    padding-bottom: 1vh;
+}
+
+#configsDiv, #blankDiv {
+    flex: 1 0 auto;
+}
+
+#screenDiv {
+    flex: 2 0 auto;
+}
+
+.fool {
+    display: flex;
+    align-items: end;
+}
+
+#effects {
+    display: flex;
+    gap: 2vh;
+    margin-top: 0;
+}
+
+.active {
+    transform: scale(0.9);
+    box-shadow: 0 0 0 var(--shadow-color);
+    background-color: darkgray;
+}
